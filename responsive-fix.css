@@ -1,0 +1,92 @@
+/* ===== RESPONSIVE FIX - NOTEWAY ===== */
+/* Corrections supplémentaires pour mobile */
+
+/* Éviter les débordements sur tous les écrans */
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+    position: relative;
+}
+
+/* Ajustement des conteneurs */
+.container, .app-container {
+    overflow-x: hidden;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+/* Tableaux responsives sur mobile */
+@media (max-width: 768px) {
+    .table-container {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    .bulletin-table {
+        min-width: 800px;
+    }
+}
+
+/* Ajustement des cartes sur mobile */
+@media (max-width: 480px) {
+    .class-grid, .serie-grid {
+        gap: 12px;
+    }
+    
+    .class-card, .serie-card {
+        padding: 15px 12px;
+    }
+    
+    .class-number {
+        font-size: 2rem;
+    }
+    
+    .class-name, .serie-name {
+        font-size: 1rem;
+    }
+}
+
+/* Ajustement des modals sur mobile */
+@media (max-width: 480px) {
+    .modal-content {
+        margin: 15px;
+        padding: 20px;
+        width: calc(100% - 30px);
+    }
+    
+    .modal-header h3 {
+        font-size: 1.3rem;
+    }
+    
+    .trim-option {
+        padding: 12px;
+    }
+}
+
+/* Ajustement des inputs sur mobile */
+@media (max-width: 480px) {
+    .note-input {
+        height: 40px;
+        font-size: 0.85rem;
+    }
+    
+    .note-controls {
+        right: -28px;
+    }
+    
+    .note-btn {
+        width: 22px;
+        height: 22px;
+    }
+}
+
+/* Fix pour le header fixe sur mobile */
+@media (max-width: 768px) {
+    .main-header {
+        padding: 10px 0;
+    }
+    
+    .hero {
+        padding-top: 90px;
+    }
+}

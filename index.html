@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOTEWAY • Ton bulletin en mode swag 📱🔥</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive-fix.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    
+</head>
+<body>
+    <!-- HEADER AVEC VIBES LOMÉ -->
+    <header class="main-header">
+        <div class="container">
+            <nav class="navbar">
+                <!-- LOGO STYLÉ -->
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">📚</div>
+                    <div class="logo-text">
+                        <span class="logo-main">NOTEWAY</span>
+                        <span class="logo-tag">by A.G.A</span>
+                    </div>
+                </a>
+                
+                <!-- MENU DESKTOP CHAUD -->
+                <div class="desktop-menu">
+                    <a href="index.html" class="nav-link active">
+                        <i class="fas fa-fire"></i>
+                        Accueil
+                    </a>
+                    <a href="#features" class="nav-link">
+                        <i class="fas fa-bolt"></i>
+                        Fonctions
+                    </a>
+                    <a href="#about" class="nav-link">
+                        <i class="fas fa-users"></i>
+                        Communauté
+                    </a>
+                    <a href="#" class="btn-login">
+                        <i class="fas fa-user-circle"></i>
+                        Mon Compte
+                    </a>
+                </div>
+                
+                <!-- MENU HAMBURGER MOBILE -->
+                <div class="mobile-menu-btn" id="menuToggle">
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MENU MOBILE OVERLAY STYLÉ -->
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <div class="mobile-header">
+                <div class="mobile-logo">
+                    <span class="logo-icon">📚</span>
+                    <span class="logo-text">NOTEWAY</span>
+                </div>
+                <button class="close-menu" id="closeMenu">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="mobile-nav-links">
+                <a href="index.html" class="mobile-nav-link active">
+                    <i class="fas fa-home"></i>
+                    <span>Accueil</span>
+                    <span class="nav-badge">🔥</span>
+                </a>
+                
+                <a href="college.html" class="mobile-nav-link">
+                    <i class="fas fa-school"></i>
+                    <span>Collège</span>
+                    <span class="nav-badge">6→3</span>
+                </a>
+                
+                <a href="lycee.html" class="mobile-nav-link">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Lycée</span>
+                    <span class="nav-badge">2→T</span>
+                </a>
+                
+                <a href="#features" class="mobile-nav-link">
+                    <i class="fas fa-star"></i>
+                    <span>Pourquoi nous ?</span>
+                    <span class="nav-badge">⭐</span>
+                </a>
+                
+                <a href="#stats" class="mobile-nav-link">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Statistiques</span>
+                    <span class="nav-badge">📈</span>
+                </a>
+                
+               
+              
+                
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO SECTION ULTRA CHAUD -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <!-- BADGE TRENDY -->
+                <div class="trend-badge">
+                    <span class="trend-icon">🔥</span>
+                    <span class="trend-text">TRENDING À LOMÉ</span>
+                </div>
+                
+                <!-- TITRE CHAUD -->
+                <h1 class="hero-title">
+                    <span class="title-line">ARRÊTE DE GALÉRER</span>
+                    <span class="title-line highlight">AVEC TES CALCULS</span>
+                    <span class="title-line">TA MOYENNE EN 1 CLIC</span>
+                </h1>
+                
+                <!-- SOUS-TITRE SWAG -->
+                <p class="hero-subtitle">
+                    La seule app qui parle ta langue. 
+                    <span class="sub-highlight">Coefficients officiels du Togo</span>, 
+                    calcul instantané, et un style qui déchire.
+                </p>
+                
+                <!-- CTA BUTTONS CHAUD -->
+                <div class="hero-actions">
+                    <a href="college.html" class="btn-hero btn-college">
+                        <div class="btn-icon">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <div class="btn-content">
+                            <span class="btn-title">JE SUIS AU COLLÈGE</span>
+                            <span class="btn-desc">6ème • 5ème • 4ème • 3ème</span>
+                        </div>
+                        <div class="btn-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </a>
+                    
+                    <a href="lycee.html" class="btn-hero btn-lycee">
+                        <div class="btn-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="btn-content">
+                            <span class="btn-title">JE SUIS AU LYCÉE</span>
+                            <span class="btn-desc">2nde • 1ère • Terminale</span>
+                        </div>
+                        <div class="btn-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- STATS IMPRESSIONNANTES -->
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <span class="stat-number">5,000+</span>
+                        <span class="stat-label">Élèves nous font confiance</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">⚡</span>
+                        <span class="stat-label">Calcul en 3 secondes</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">💯</span>
+                        <span class="stat-label">Précis comme ton prof</span>
+                    </div>
+                </div>
+            </div>
+            
+
+                
+                <!-- EFFETS VISUELS -->
+                <div class="visual-effects">
+                    <div class="effect effect-1"></div>
+                    <div class="effect effect-2"></div>
+                    <div class="effect effect-3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION FEATURES ULTRA CHAUD -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-intro">
+                <h2 class="section-title">
+                    <span class="title-part">POURQUOI LES ÉLÈVES</span>
+                    <span class="title-part highlight">KIF GRAVE NOTEWAY</span>
+                </h2>
+                <p class="section-subtitle">
+                    Parce que calculer sa moyenne doit être aussi simple que scroller sur TikTok.
+                </p>
+            </div>
+            
+            <div class="features-grid">
+                <!-- FEATURE 1 -->
+                <div class="feature-card feature-1">
+                    <div class="feature-header">
+                        <div class="feature-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3>ULTRA RAPIDE</h3>
+                    </div>
+                    <p>Entre tes notes, valide, BOOM ! Ta moyenne s'affiche. Plus rapide que ton 4G.</p>
+                    <div class="feature-tag">⚡ FLASH</div>
+                </div>
+                
+                <!-- FEATURE 2 -->
+                <div class="feature-card feature-2">
+                    <div class="feature-header">
+                        <div class="feature-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3>100% FIABLE</h3>
+                    </div>
+                    <p>Coefficients officiels du système togolais. Exactement comme à l'école.</p>
+                    <div class="feature-tag">🎯 PRÉCIS</div>
+                </div>
+                
+                <!-- FEATURE 3 -->
+                <div class="feature-card feature-3">
+                    <div class="feature-header">
+                        <div class="feature-icon">
+                            <i class="fas fa-comment-dots"></i>
+                        </div>
+                        <h3>COMMENTAIRES SWAG</h3>
+                    </div>
+                    <p>On te dit si t'es un boss ou si faut bosser. En langage élève, pas prof.</p>
+                    <div class="feature-tag">💬 REAL TALK</div>
+                </div>
+                
+
+                       
+                   
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION STATISTIQUES -->
+    <section class="stats" id="stats">
+        <div class="container">
+            <h2 class="stats-title">NOTEWAY EN CHIFFRES</h2>
+            
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-count="5000">0</div>
+                    <div class="stat-label">Élèves actifs</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-number" data-count="25000">0</div>
+                    <div class="stat-label">Calculs effectués</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-number" data-count="98">0</div>
+                    <div class="stat-label">% de satisfaction</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-number">∞</div>
+                    <div class="stat-label">Swag infini</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION À PROPOS CHAUD -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>CONÇU PAR CEUX QUI COMPRENNENT VOS BESOINS</h2>
+                    <p>
+                        Calculer sa moyenne peut s’avérer complexe, surtout lorsqu’on manque de méthode ou que les résultats obtenus semblent incohérents.
+                        <span class="text-highlight">NOTEWAY a été conçu pour vous offrir une solution simple, fiable et efficace.</span>
+                    </p>
+                    
+                    <div class="about-points">
+                        <div class="point">
+                            <i class="fas fa-check"></i>
+                            <span>Gagnez du temps sur vos calculs scolaires</span>
+                        </div>
+                        <div class="point">
+                            <i class="fas fa-check"></i>
+                            <span>100% gratuit, 0 arnaque</span>
+                        </div>
+                        <div class="point">
+                            <i class="fas fa-check"></i>
+                            <span>Mises à jour constantes</span>
+                        </div>
+                    </div>
+                    
+                    <div class="about-buttons">
+                        <a href="college.html" class="btn-about btn-about-college">
+                            <i class="fas fa-school"></i>
+                            Collège
+                        </a>
+                        <a href="lycee.html" class="btn-about btn-about-lycee">
+                            <i class="fas fa-graduation-cap"></i>
+                            Lycée
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="about-visual">
+                    <div class="visual-card">
+                        <div class="card-content">
+                            <i class="fas fa-heart"></i>
+                            <h3>POUR LES BOSS</h3>
+                            <p>Parce que toi aussi tu mérites des outils qui déchirent.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER STYLÉ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-icon">📚</span>
+                        <span class="logo-text">NOTEWAY</span>
+                    </div>
+                    <p class="footer-tagline">L'outil qui fait kiffer les élèves de Lomé</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>NAVIGATION</h4>
+                        <a href="index.html">Accueil</a>
+                        <a href="college.html">Collège</a>
+                        <a href="lycee.html">Lycée</a>
+                        <a href="#features">Fonctionnalités</a>
+                    </div>
+                    
+
+                       <a href="https://wa.me/22898038677?text=Bonjour,%20je%20vous%20contacte%20via%20votre%20site%20web" 
+   target="_blank" 
+   rel="noopener noreferrer"
+   class="whatsapp-link">
+   
+   <img src="https://cdn-icons-png.flaticon.com/512/220/220236.png" alt="WhatsApp" width="24" height="24">
+   Écrivez-nous sur WhatsApp
+</a>
+
+<style>
+.whatsapp-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #25D366;
+    font-weight: bold;
+    padding: 10px 15px;
+    border: 2px solid #25D366;
+    border-radius: 8px;
+    background-color: white;
+    transition: all 0.3s;
+}
+.whatsapp-link:hover {
+    background-color: #25D366;
+    color: white;
+    transform: scale(1.05);
+}
+.whatsapp-link img {
+    width: 24px;
+    height: 24px;
+}
+</style>
+
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 NOTEWAY • Fait avec ❤️ pour les boss de Lomé • Togo</p>
+                <p class="footer-note">Calcul officiel selon le système éducatif togolais</p>
+            </div>
+        </div>
+    </footer>
+   
+    
+    <!-- MENU SCRIPT -->
+    <script src="menu.js"></script>
+    <script src="visit-tracker.js"></script>
+    
+</body>
+</html>
+
+
